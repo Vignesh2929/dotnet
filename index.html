@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: radial-gradient(circle, #dbeafe, #818cf8, #312e81);
+            margin: 0;
+            padding: 30px;
+        }
+
+        #registration {
+            width: 450px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+        .heading {
+            text-align: center;
+            color: #4338ca;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .skills {
+            margin: 10px 0;
+        }
+
+        fieldset {
+            border: 2px solid #6366f1;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        legend {
+            color: #4338ca;
+            font-size: 22px;
+            font-weight: bold;
+            padding: 5px 10px;
+        }
+
+        label {
+            display: inline-block;
+            margin-bottom: 7px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input, select, textarea {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #aaa;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        #name {
+            background-color: #f0f9ff;
+        }
+
+        #number {
+            background-color: #f0fdf4;
+        }
+
+        #state {
+            border-color: #6366f1;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border: 2px solid #4f46e5;
+            box-shadow: 0 0 8px #818cf8;
+            background-color: #eef2ff;
+        }
+
+        input:hover, select:hover, textarea:hover {
+            border-color: #6366f1;
+        }
+
+        input:valid {
+            border-left: 4px solid #22c55e;
+        }
+
+        input:invalid:not(:placeholder-shown) {
+            border-left: 4px solid #ef4444;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+            cursor: pointer;
+        }
+
+        input[type="radio"]:checked,
+        input[type="checkbox"]:checked {
+            outline: 2px solid #a5b4fc;
+        }
+
+        .skills input {
+            margin-right: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: radial-gradient(circle, #818cf8, #4338ca);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: radial-gradient(circle, #4f46e5, #1e1b4b);
+            box-shadow: 0 4px 12px ;
+        }
+    
+
+            body {
+                padding: 10px;
+            }
+    </style>
+</head>
+
+<body>
+
+<div id="registration">
+
+    <fieldset>
+        <legend>Student Registration</legend>
+
+        <h2 class="heading">Registration Form</h2>
+
+        <form action="#" method="post">
+
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"
+                placeholder="Enter Your Name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="user">Username:</label>
+                <input type="text" id="user" name="username"
+                placeholder="Enter your username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="number">Number:</label>
+                <input type="tel" id="number" name="number"
+                minlength="10" maxlength="10"
+                pattern="[6-9]{1}[0-9]{9}"
+                placeholder="Enter Your Phone Number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="adres">Address:</label>
+                <textarea id="adres" name="address"
+                rows="5" cols="30"
+                placeholder="Enter your address here..."
+                required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="emil">Email:</label>
+                <input type="email" id="emil" name="email"
+                placeholder="Enter the email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="pass">Password:</label>
+                <input type="password" id="pass" name="password"
+                placeholder="Enter your password"
+                minlength="8" required>
+            </div>
+
+            <div class="form-group">
+                <label for="dat">Date:</label>
+                <input type="date" id="dat" name="date">
+            </div>
+
+            <div class="form-group">
+                <label>Gender:</label><br>
+
+                <input type="radio" id="Male"
+                name="gender" value="Male" required>
+                <label for="Male">Male</label>
+
+                <input type="radio" id="Fe-male"
+                name="gender" value="Female">
+                <label for="Fe-male">Female</label>
+            </div>
+
+            <div class="form-group">
+                <label>Choose Skills:</label>
+
+                <div class="skills">
+                    <input type="checkbox" id="html" name="skills" value="HTML">
+                    <label for="html">HTML</label>
+                </div>
+
+                <div class="skills">
+                    <input type="checkbox" id="css" name="skills" value="CSS">
+                    <label for="css">CSS</label>
+                </div>
+
+                <div class="skills">
+                    <input type="checkbox" id="js" name="skills" value="JavaScript">
+                    <label for="js">JS</label>
+                </div>
+
+                <div class="skills">
+                    <input type="checkbox" id="java" name="skills" value="Java">
+                    <label for="java">Java</label>
+                </div>
+
+                <div class="skills">
+                    <input type="checkbox" id="python" name="skills" value="Python">
+                    <label for="python">Python</label>
+                </div>
+
+                <div class="skills">
+                    <input type="checkbox" id="c1" name="skills" value="C#">
+                    <label for="c1">C#</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="state">Select State:</label>
+                <select name="state" id="state" required>
+                    <option value="">Select State</option>
+                    <option value="Andhra Pradesh">Andhra Pradesh</option>
+                    <option value="Telangana">Telangana</option>
+                    <option value="Tamil Nadu">Tamil Nadu</option>
+                    <option value="Karnataka">Karnataka</option>
+                    <option value="Kerala">Kerala</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="course">Select Course:</label>
+                <select name="course" id="course" required>
+                    <option value="">Select Course</option>
+                    <option value="B.Tech">B.Tech</option>
+                    <option value="Degree">Degree</option>
+                    <option value="MBA">MBA</option>
+                    <option value="MCA">MCA</option>
+                    <option value="Diploma">Diploma</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="qual">Select Qualification:</label>
+                <select name="qualification" id="qual" required>
+                    <option value="">Select Qualification</option>
+                    <option value="10th">10th</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Graduation">Graduation</option>
+                    <option value="Post Graduation">Post Graduation</option>
+                    <option value="PhD">PhD</option>
+                </select>
+            </div>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </fieldset>
+
+</div>
+
+</body>
+</html>
