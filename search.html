@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <div>
+            <input type="text" id="inp" onkeyup="filterelements()" placeholder="Search item"/>
+            <ol id="ord"></ol>
+        </div>
+        <script>
+            lis=["html","css","js","Node","Express","React","mysql","mongodb","ds","c#","dotnet","java","python","C++","C","Spring boot"];
+            function filterelements(){
+                let i=document.getElementById("inp").value.toLowerCase();
+                 let listitem = lis.filter((r) =>
+                r.toLowerCase().includes(i)
+            );
+            ord.innerHTML = "";
+               listitem.forEach((r)=>{
+                let l=document.createElement("li");
+                l.textContent=r;
+                let ordd=document.getElementById("ord")
+                ordd.appendChild(l);
+            });
+            }
+            filterelements();
+        </script>
+    </body>
+</html>
