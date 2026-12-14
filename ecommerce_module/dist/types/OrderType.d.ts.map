@@ -1,1 +1,0 @@
-{"version":3,"file":"OrderType.d.ts","sourceRoot":"","sources":["../../src/types/OrderType.ts"],"names":[],"mappings":"AAAA,MAAM,WAAW,SAAS;IACtB,OAAO,EAAC,MAAM,CAAC;IACf,SAAS,EAAC,MAAM,CAAC;IACjB,MAAM,EAAC,MAAM,CAAC;IACd,QAAQ,CAAC,SAAS,EAAC,IAAI,CAAC;IACxB,QAAQ,CAAC,YAAY,EAAC,IAAI,CAAC;CAC9B"}
